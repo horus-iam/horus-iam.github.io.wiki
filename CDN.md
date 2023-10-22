@@ -1,3 +1,7 @@
 ## horus web login page
 
 ![image](https://github.com/horus-iam/horus-iam.github.io/assets/3322836/a43c99c3-a6ff-4716-b27e-7132e4938d45)
+
+## horus docs logo
+
+![image](https://github.com/horus-iam/horus-iam.github.io/assets/3322836/03134646-0677-4810-8596-1d7a744b8256)
