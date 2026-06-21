@@ -4,7 +4,8 @@
 
 ## logo 256
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/8e9e6eef-2299-41f0-9917-736f7b36003d" />
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/85b9493b-cb16-49a9-96c1-918ad78ef68c" />
+
 
 
 ## horus web login page
